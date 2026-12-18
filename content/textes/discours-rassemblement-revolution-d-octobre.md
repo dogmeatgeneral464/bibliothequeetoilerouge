@@ -109,6 +109,3 @@ Vive le marxisme, le léninisme, la pensée-maotsétoung, toujours victorieux!
 Vive le président Mao, notre grand commandant et chef et grand pilote!
 
 Qu’il vive longtemps, très longtemps!
-Archives Liu 	
-Sommaire 	Début de page
-	Archive K. Marx
