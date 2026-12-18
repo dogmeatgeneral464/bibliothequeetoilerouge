@@ -3,7 +3,7 @@ title: "Discours du camarade Lin Piao au rassemblement pour reçevoir les enseig
 date: 3 novembre 1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
-source: "Marxists Internet Archive (section française)"
+source: "La Grande Révolution culturelle prolétarienne, Recueil de documents importants. pp. 310-319. Editions en langues étrangières: Pékin (1970)"
 ---
 
 Etudiants et élèves, camarades,
@@ -41,8 +41,3 @@ Vive la victoire de la Grande Révolution culturelle prolétarienne!
 Vive le Parti communsite chinois!
 
 Vive le président Mao! Qu’il vive très longtemps! Qu’il vive très, très longtemps!
-
-Source: La Grande Révolution culturelle prolétarienne, Recueil de documents importants. pp. 310-319. Editions en langues étrangières: Pékin (1970)
-Archives Liu 	
-Sommaire 	Début de page
-	Archive K. Marx
