@@ -26,6 +26,10 @@ jobs:
           sudo dpkg -i "${{ runner.temp }}/hugo.deb"
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
+      - name: Corriger les dates mal écrites
+        run: |
+          find content -name '*.md' -exec sed -i -E 's/^date: ([0-9]{2})-([0-9]{2})-([0-9]{4})[[:space:]]*$/date: \3-\2-\1/' {} +
+          find content -name '*.md' -exec sed -i -E '/^date: [0-9]{4}-[0-9]{2}-[0-9]{2}[[:space:]]*$/b; /^date:/d' {} +
       - name: Configurer Pages
         id: pages
         uses: actions/configure-pages@v5
