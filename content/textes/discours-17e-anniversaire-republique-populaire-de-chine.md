@@ -1,6 +1,6 @@
 ---
 title: "Discours du camarade Lin Piao prononcé au rassemblement en l’honneur du 17e anniversaire de la République populaire de Chine"
-date: 1 octobre 1966
+date: 1-10-1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: ""
