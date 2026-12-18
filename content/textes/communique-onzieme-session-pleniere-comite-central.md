@@ -1,6 +1,6 @@
 ---
 title: "Communiqué de la onzième session plénière du Comité central issu du VIIIe Congrès du Parti communiste chinois"
-date: 12-08-1966
+date: 1966-08-12
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: ""
