@@ -1,6 +1,6 @@
 ---
 title: "Procès-verbal des causeries sur le travail littéraire et artistique dans les forces armées, dont la convocation a été confiée par le camarade Lin Piao à la camarade Kiang Tsing"
-date: 2--20 février 1966
+date: 20-02-1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: "La Grande Révolution culturelle prolétarienne, Recueil de documents importants. pp. 226-272 . Editions en langues étrangières: Pékin (1970)"
