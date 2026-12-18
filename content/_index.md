@@ -2,4 +2,4 @@
 title: "Accueil"
 ---
 
-Bienvenue. Cette bibliothèque rassemble des textes en libre accès. Parcourez-les par titre, par auteur·e ou par sujet, ou utilisez la recherche.
+<img src="star-icon-19119.png" alt="Étoile rouge" width="160">
