@@ -2,4 +2,4 @@
 title: "Accueil"
 ---
 
-<img src="star-icon-19119.png" alt="Étoile rouge" width="160">
+<img src="images/star-icon-19119.png" alt="Étoile rouge" width="160">
