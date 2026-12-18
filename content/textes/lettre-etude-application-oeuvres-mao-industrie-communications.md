@@ -1,6 +1,6 @@
 ---
 title: "Lettre écrite par le camarade Lin Piao à propos de l’étude et l’application vivantes des oeuvres du président Mao sur les fronts de l’industrie et des communications"
-date: 11-03-1966
+date: 1966-03-11
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: "Marxists Internet Archive (section française)"
