@@ -1,6 +1,8 @@
 {{ define "main" }}
-<h1>{{ site.Title }}</h1>
-<div class="intro">{{ .Content }}</div>
+<div style="text-align: center;">
+  <h1>{{ site.Title }}</h1>
+  <div class="intro">{{ .Content }}</div>
+</div>
 
 <h2>Derniers ajouts</h2>
 {{ $textes := where site.RegularPages "Section" "textes" }}
