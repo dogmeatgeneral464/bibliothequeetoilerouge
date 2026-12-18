@@ -1,6 +1,6 @@
 ---
 title: "Discours du camarade Lin Piao au rassemblement pour reçevoir les enseignants, étudiants et élèves venus des differentes parties du pays à Pékin"
-date: 3 novembre 1966
+date: 3-11-1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: "La Grande Révolution culturelle prolétarienne, Recueil de documents importants. pp. 310-319. Editions en langues étrangières: Pékin (1970)"
