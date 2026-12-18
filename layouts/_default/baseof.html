@@ -10,7 +10,7 @@
 </head>
 <body>
   <header class="entete">
-    <a class="nom" href="{{ "/" | relURL }}">{{ site.Title }}</a>
+    <a class="nom" href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a>
     <nav aria-label="Navigation principale">
       {{ range site.Menus.main }}<a href="{{ .URL | relURL }}">{{ .Name }}</a>{{ end }}
     </nav>
