@@ -1,6 +1,6 @@
 ---
 title: "Allocution du camarade Lin Piao au rassemblement de masse célébrant la Grande Révolution culturelle prolétarienne"
-date: 18-08-1966
+date: 1966-08-18
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: "La Grande Révolution culturelle prolétarienne, Recueil de documents importants. pp. 276-283. Editions en langues étrangières: Pékin (1970)"
