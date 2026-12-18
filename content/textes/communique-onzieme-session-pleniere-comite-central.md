@@ -3,7 +3,7 @@ title: "Communiqué de la onzième session plénière du Comité central issu du
 date: 12 août 1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
-source: "Marxists Internet Archive (section française)"
+source: ""
 ---
 
 La onzième plénière du Comité central issu du VIIIe Congrès du Parti communiste chinois s’est tenue à Pékin du 1er au 12 août 1966.
