@@ -1,6 +1,6 @@
 ---
 title: "Circulaire du Comité central du Parti communiste chinois"
-date: 16 mai 1966
+date: 16-05-1966
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: ""
