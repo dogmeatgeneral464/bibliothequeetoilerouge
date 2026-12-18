@@ -1,6 +1,6 @@
 ---
 title: "Discours du camarade Lin Piao au rassemblement organisé à Pékin à l’occassion de la révolution d’octobre"
-date: 6-11-1967
+date: 1967-11-6
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: ""
