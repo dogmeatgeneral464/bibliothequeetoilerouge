@@ -1,6 +1,6 @@
 ---
 title: "Discours du camarade Lin Piao prononcé au rassemblement en l’honneur du 19e anniversaire de la République populaire de Chine"
-date: 1 octobre 1968
+date: 1-10-1968
 auteurs: ["Lin Biao"]
 sujets: ["Chine", "Révolution culturelle"]
 source: "Marxists Internet Archive (section française)"
