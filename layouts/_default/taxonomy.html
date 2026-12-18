@@ -1,0 +1,23 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul class="liste">
+  {{ $connus := slice }}
+  {{ if eq .Data.Plural "auteurs" }}
+    {{ range site.Data.auteurs }}
+      {{ $cle := urlize .nom }}
+      {{ $connus = $connus | append $cle }}
+      {{ $page := site.GetPage (printf "/auteurs/%s" $cle) }}
+      <li>
+        {{ if $page }}<a href="{{ $page.RelPermalink }}">{{ .nom }}</a>{{ else }}{{ .nom }}{{ end }}
+        <span class="meta">{{ .dates }}</span><br>
+        <span class="meta">{{ .note }}</span>
+      </li>
+    {{ end }}
+  {{ end }}
+  {{ range .Data.Terms.Alphabetical }}
+    {{ if not (in $connus (urlize .Name)) }}
+    <li><a href="{{ .Page.RelPermalink }}">{{ .Page.Title }}</a> <span class="meta">{{ .Count }}</span></li>
+    {{ end }}
+  {{ end }}
+</ul>
+{{ end }}

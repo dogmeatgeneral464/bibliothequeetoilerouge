@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article data-pagefind-body>
+  <h1>{{ .Title }}</h1>
+  <p class="meta">
+    {{ with .GetTerms "auteurs" }}{{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}{{ end }}
+    {{ with .Params.source }}<br>Source : {{ . }}{{ end }}
+  </p>
+  {{ with .GetTerms "sujets" }}
+  <p class="meta" data-pagefind-ignore>Sujets : {{ range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}">{{ $t.LinkTitle }}</a>{{ end }}</p>
+  {{ end }}
+  <div class="texte">{{ .Content }}</div>
+</article>
+{{ end }}

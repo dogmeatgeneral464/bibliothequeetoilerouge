@@ -1,0 +1,6 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<ul class="liste">
+  {{ range .Pages.ByTitle }}{{ partial "entree.html" . }}{{ end }}
+</ul>
+{{ end }}

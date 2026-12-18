@@ -1,0 +1,12 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<link href="{{ "pagefind/pagefind-ui.css" | relURL }}" rel="stylesheet">
+<script src="{{ "pagefind/pagefind-ui.js" | relURL }}"></script>
+<div id="recherche"></div>
+<noscript><p>La recherche demande JavaScript. Sinon, parcourez les textes par <a href="{{ "textes/" | relURL }}">titre</a>.</p></noscript>
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    new PagefindUI({ element: "#recherche", showSubResults: true, showImages: false });
+  });
+</script>
+{{ end }}

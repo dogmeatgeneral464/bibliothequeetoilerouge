@@ -1,0 +1,7 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<div class="intro">{{ .Content }}</div>
+<ul class="liste">
+  {{ range .Pages.ByTitle }}{{ partial "entree.html" . }}{{ end }}
+</ul>
+{{ end }}

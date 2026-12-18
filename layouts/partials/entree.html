@@ -1,0 +1,4 @@
+<li>
+  <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{ with .GetTerms "auteurs" }}<span class="meta">{{ range $i, $t := . }}{{ if $i }}, {{ end }}{{ $t.LinkTitle }}{{ end }}</span>{{ end }}
+</li>

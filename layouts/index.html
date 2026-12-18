@@ -1,0 +1,15 @@
+{{ define "main" }}
+<h1>{{ site.Title }}</h1>
+<div class="intro">{{ .Content }}</div>
+
+<h2>Derniers ajouts</h2>
+{{ $textes := where site.RegularPages "Section" "textes" }}
+{{ with $textes }}
+<ul class="liste">
+  {{ range first 10 $textes.ByDate.Reverse }}{{ partial "entree.html" . }}{{ end }}
+</ul>
+<p><a href="{{ "textes/" | relURL }}">Voir tous les textes</a></p>
+{{ else }}
+<p>Aucun texte pour le moment. Ajoutez un fichier dans le dossier <code>content/textes/</code>.</p>
+{{ end }}
+{{ end }}
