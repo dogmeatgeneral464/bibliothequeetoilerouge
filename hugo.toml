@@ -2,7 +2,7 @@
 baseURL = "https://example.org/"
 languageCode = "fr"
 defaultContentLanguage = "fr"
-title = "Ma bibliothèque"
+title = "Bibliothèque étoile rouge"
 enableRobotsTXT = true
 
 [params]
